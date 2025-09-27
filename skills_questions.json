@@ -1,0 +1,1496 @@
+{
+  "python":[
+  {
+    "id": 1,
+    "question": "What is Python?",
+    "options": ["A type of snake","A low-level programming language","A high-level, interpreted programming language known for its simplicity and readability","A database language"],
+    "answer": "A high-level, interpreted programming language known for its simplicity and readability",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 2,
+    "question": "How do you create a variable in Python?",
+    "options": ["var x = 10","int x = 10","x = 10","let x = 10"],
+    "answer": "x = 10",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 3,
+    "question": "How do you get input from the user?",
+    "options": ["input()","scanf()","cin >>","read()"],
+    "answer": "input()",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 4,
+    "question": "How do you print output in Python?",
+    "options": ["print()","echo","printf()","System.out.println()"],
+    "answer": "print()",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 5,
+    "question": "What is a Python list?",
+    "options": ["An ordered, mutable collection of items","An immutable collection of items","A key-value data structure","A mathematical set"],
+    "answer": "An ordered, mutable collection of items",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 6,
+    "question": "How do you access elements in a list?",
+    "options": ["By key","By position using index","By value","By pointer"],
+    "answer": "By position using index",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 7,
+    "question": "How do you add an element to a list?",
+    "options": ["list.insert()","list.add()","list.append()","list.push()"],
+    "answer": "list.append()",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 8,
+    "question": "How do you remove an element from a list?",
+    "options": ["list.delete()","list.remove() or list.pop()","list.clear()","list.cut()"],
+    "answer": "list.remove() or list.pop()",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 9,
+    "question": "What is a tuple in Python?",
+    "options": ["An ordered, immutable collection of items","An unordered, mutable collection of items","A dictionary","A key-value data structure"],
+    "answer": "An ordered, immutable collection of items",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 10,
+    "question": "What is a Python dictionary?",
+    "options": ["A collection of key-value pairs","A sequence of characters","An immutable collection","A mathematical set"],
+    "answer": "A collection of key-value pairs",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 11,
+    "question": "How do you access dictionary values?",
+    "options": ["Using dict.key","Using dict[index]","Using dict[key] or dict.get(key)","Using dict.value"],
+    "answer": "Using dict[key] or dict.get(key)",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 12,
+    "question": "What is a Python set?",
+    "options": ["An ordered collection of items","A mutable collection with duplicates","An unordered collection of unique items","A key-value collection"],
+    "answer": "An unordered collection of unique items",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 13,
+    "question": "What is a Python string?",
+    "options": ["A sequence of numbers","A sequence of characters","A collection of key-value pairs","A mathematical object"],
+    "answer": "A sequence of characters",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 14,
+    "question": "How do you find the length of a string?",
+    "options": ["length()","count()","len()","size()"],
+    "answer": "len()",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 15,
+    "question": "Which is an arithmetic operator in Python?",
+    "options": ["==","and","+","is"],
+    "answer": "+",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 16,
+    "question": "Which is a comparison operator?",
+    "options": ["+"," >=","and","or"],
+    "answer": ">=",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 17,
+    "question": "Which is a logical operator?",
+    "options": ["not","+","==","%"],
+    "answer": "not",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 18,
+    "question": "What is an 'if' statement used for?",
+    "options": ["Repeating code","Handling errors","Executing code when a condition is true","Defining functions"],
+    "answer": "Executing code when a condition is true",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 19,
+    "question": "Which is the correct 'for' loop syntax?",
+    "options": ["for (i=0; i<5; i++)","for i in range(5):","loop for 5 times","foreach(i in range(5))"],
+    "answer": "for i in range(5):",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 20,
+    "question": "Which is the correct 'while' loop syntax?",
+    "options": ["while (x>0) {print(x)}","while x > 0: print(x)","loop while x>0","while[x>0]: print(x)"],
+    "answer": "while x > 0: print(x)",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 21,
+    "question": "What are Python's common data types?",
+    "options": ["int, float, str, list, tuple, dict, set, bool","integer, decimal, string, array, record","char, double, long, struct","text, number, object, array"],
+    "answer": "int, float, str, list, tuple, dict, set, bool",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 22,
+    "question": "What is the difference between '==' and '='?",
+    "options": ["'=' is comparison, '==' is assignment","'=' is assignment, '==' is comparison","Both are assignment operators","Both are comparison operators"],
+    "answer": "'=' is assignment, '==' is comparison",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 23,
+    "question": "How is a tuple different from a list?",
+    "options": ["Tuples are mutable, lists are immutable","Tuples are immutable, lists are mutable","Both are mutable","Both are immutable"],
+    "answer": "Tuples are immutable, lists are mutable",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 24,
+    "question": "How do you add or update dictionary items?",
+    "options": ["dict.update() only","dict.add()","dict[key] = value","dict.insert()"],
+    "answer": "dict[key] = value",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 25,
+    "question": "How do you delete items from a dictionary?",
+    "options": ["dict.clear()","dict.remove()","del dict[key] or dict.pop(key)","dict.cut()"],
+    "answer": "del dict[key] or dict.pop(key)",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 26,
+    "question": "How do sets differ from lists?",
+    "options": ["Sets are ordered and allow duplicates","Sets are unordered and don’t allow duplicates","Lists are unordered and don’t allow duplicates","Both are identical"],
+    "answer": "Sets are unordered and don’t allow duplicates",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 27,
+    "question": "How do you concatenate strings in Python?",
+    "options": ["Using '+' or join()","Using & operator","Using concat()","Using merge()"],
+    "answer": "Using '+' or join()",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 28,
+    "question": "What are Python operators?",
+    "options": ["Keywords in Python","Symbols that perform operations on values","Functions in Python","Special constants"],
+    "answer": "Symbols that perform operations on values",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 29,
+    "question": "How do you write an if-else statement?",
+    "options": ["if (x > 0) then print('Positive') else print('Negative')","if x > 0: print('Positive') else: print('Non-positive')","if-else(x>0)","if (x>0) {print('Positive')} else {print('Negative')}"],
+    "answer": "if x > 0: print('Positive') else: print('Non-positive')",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 30,
+    "question": "What does 'elif' stand for?",
+    "options": ["Else if","Else loop","Else in function","Else inside for"],
+    "answer": "Else if",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 31,
+    "question": "Difference between 'for' and 'while' loops?",
+    "options": ["for is condition-based, while is sequence-based","for is for sequences, while is for conditions","Both are same","for runs once, while runs many times"],
+    "answer": "for is for sequences, while is for conditions",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 32,
+    "question": "What are Python functions?",
+    "options": ["Blocks of reusable code","Python libraries","Special operators","Reserved keywords"],
+    "answer": "Blocks of reusable code",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 33,
+    "question": "How do you define a function?",
+    "options": ["function greet()","def greet():","fun greet()","create function greet"],
+    "answer": "def greet():",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 34,
+    "question": "How do you call a function?",
+    "options": ["call greet","invoke greet","greet()","use greet"],
+    "answer": "greet()",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 35,
+    "question": "Difference between positional and keyword arguments?",
+    "options": ["Positional → by order, Keyword → by name","Both are same","Positional → by name, Keyword → by order","Both by reference"],
+    "answer": "Positional → by order, Keyword → by name",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 36,
+    "question": "What are Python modules?",
+    "options": ["Functions in Python","External executables","Files containing Python code","Python compilers"],
+    "answer": "Files containing Python code",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 37,
+    "question": "How do you import a module?",
+    "options": ["include module_name","use module_name","import module_name","add module_name"],
+    "answer": "import module_name",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 38,
+    "question": "What is the 'math' module used for?",
+    "options": ["Networking functions","Database operations","Mathematical functions","File handling"],
+    "answer": "Mathematical functions",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 39,
+    "question": "How do you handle exceptions in Python?",
+    "options": ["try-except","error-catch","exception block","if-else"],
+    "answer": "try-except",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 40,
+    "question": "How do you open a file?",
+    "options": ["open(filename, mode)","file.open(filename)","openfile(filename)","File(filename)"],
+    "answer": "open(filename, mode)",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 41,
+    "question": "What is a Python class?",
+    "options": ["A blueprint for objects","A list of functions","A type of dictionary","A sequence of strings"],
+    "answer": "A blueprint for objects",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 42,
+    "question": "How do you create an object of a class?",
+    "options": ["obj = ClassName()","obj.create(ClassName)","ClassName.make()","new ClassName"],
+    "answer": "obj = ClassName()",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 43,
+    "question": "What is inheritance in Python?",
+    "options": ["A class inheriting attributes from another","Copying variables","Repeating functions","Sharing modules"],
+    "answer": "A class inheriting attributes from another",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 44,
+    "question": "What are list comprehensions?",
+    "options": ["Special loops","A concise way to create lists","Functions for lists","Modules for lists"],
+    "answer": "A concise way to create lists",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 45,
+    "question": "Difference between append() and extend()?",
+    "options": ["append() adds single element, extend() adds multiple elements","append() adds list, extend() adds string","Both are same","append() sorts, extend() reverses"],
+    "answer": "append() adds single element, extend() adds multiple elements",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 46,
+    "question": "How do you sort a list?",
+    "options": ["list.sort() or sorted(list)","list.order()","list.arrange()","list.sequence()"],
+    "answer": "list.sort() or sorted(list)",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 47,
+    "question": "How do you reverse a list?",
+    "options": ["list.reverse() or list[::-1]","list.flip()","list.turn()","list.swap()"],
+    "answer": "list.reverse() or list[::-1]",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 48,
+    "question": "Difference between shallow and deep copy?",
+    "options": ["Shallow copies references, deep copies objects","Shallow copies objects, deep copies references","Both copy objects deeply","Both copy references only"],
+    "answer": "Shallow copies references, deep copies objects",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 49,
+    "question": "How do you read and write files?",
+    "options": ["read(), write()","file.readwrite()","file.input(), file.output()","open.read(), open.write()"],
+    "answer": "read(), write()",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 50,
+    "question": "What are Python’s built-in data structures?",
+    "options": ["list, tuple, set, dictionary","array, record, stack","tree, graph, heap","table, index, view"],
+    "answer": "list, tuple, set, dictionary",
+    "difficulty": "Hard"
+  }
+
+],
+
+  "html": [
+    {
+      "question": "Which HTML tag is used to create a hyperlink?",
+      "options": ["<a>", "<link>", "<href>", "<url>"],
+      "answer": "<a>"
+    },
+    {
+      "question": "Which attribute is used in <img> tag to display an image?",
+      "options": ["src", "href", "alt", "link"],
+      "answer": "src"
+    },
+    {
+      "question": "Which tag is used to create an ordered list?",
+      "options": ["<ul>", "<ol>", "<li>", "<list>"],
+      "answer": "<ol>"
+    },
+    {
+      "question": "What does HTML stand for?",
+      "options": ["Hyperlinks and Text Markup Language", "Home Tool Markup Language", "Hyper Text Markup Language", "Hyperlink Texting Mode Language"],
+      "answer": "Hyper Text Markup Language"
+    },
+    {
+      "question": "Which tag is used to insert a line break?",
+      "options": ["<break>", "<br>", "<lb>", "<line>"],
+      "answer": "<br>"
+    }
+  ],
+
+    "machine learning":[
+
+  {
+    "id": 1,
+    "question": "What is Machine Learning?",
+    "options": ["A database system","A programming language","A field of AI that enables systems to learn from data and improve performance without explicit programming","A hardware framework"],
+    "answer": "A field of AI that enables systems to learn from data and improve performance without explicit programming",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 2,
+    "question": "What are the types of Machine Learning?",
+    "options": ["Only Supervised and Unsupervised Learning","Supervised, Unsupervised, Semi-supervised, and Reinforcement Learning","Clustering and Classification only","Deep Learning and Neural Networks only"],
+    "answer": "Supervised, Unsupervised, Semi-supervised, and Reinforcement Learning",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 3,
+    "question": "What is Supervised Learning?",
+    "options": ["Training models on labeled data to predict outcomes","Training models on unlabeled data","Training without data","Learning with trial and error using rewards"],
+    "answer": "Training models on labeled data to predict outcomes",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 4,
+    "question": "What is Unsupervised Learning?",
+    "options": ["Training with labeled data","Training without any dataset","Training models on unlabeled data to find patterns or groupings","Learning with reinforcement signals"],
+    "answer": "Training models on unlabeled data to find patterns or groupings",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 5,
+    "question": "What is the difference between classification and regression?",
+    "options": ["Classification predicts continuous values, regression predicts discrete labels","Classification predicts discrete labels, regression predicts continuous values","Both predict only categories","Both predict only numbers"],
+    "answer": "Classification predicts discrete labels, regression predicts continuous values",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 6,
+    "question": "What is a training dataset?",
+    "options": ["A dataset used to evaluate the model","A dataset used to train the model","A dataset used only for clustering","A dataset without labels"],
+    "answer": "A dataset used to train the model",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 7,
+    "question": "What is a test dataset?",
+    "options": ["A dataset used to train the model","A dataset used to evaluate the model on unseen data","A dataset with missing values","A dataset used for clustering"],
+    "answer": "A dataset used to evaluate the model on unseen data",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 8,
+    "question": "What is a feature in ML?",
+    "options": ["The target variable","An individual measurable property of the data","The training dataset","The model weights"],
+    "answer": "An individual measurable property of the data",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 9,
+    "question": "What is a label in ML?",
+    "options": ["The input data","The output target value in supervised learning","The features of data","The algorithm name"],
+    "answer": "The output target value in supervised learning",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 10,
+    "question": "What is a decision tree?",
+    "options": ["A clustering algorithm","A flowchart-like structure for classification or regression","A preprocessing technique","A deep learning model"],
+    "answer": "A flowchart-like structure for classification or regression",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 11,
+    "question": "What is k-nearest neighbors (KNN)?",
+    "options": ["An optimization algorithm","An unsupervised clustering technique","A supervised algorithm that predicts based on nearest neighbors","A regression-only algorithm"],
+    "answer": "A supervised algorithm that predicts based on nearest neighbors",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 12,
+    "question": "What is an epoch?",
+    "options": ["One complete pass through training data","One batch of training","A model evaluation metric","A type of neural network"],
+    "answer": "One complete pass through training data",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 13,
+    "question": "What is model evaluation?",
+    "options": ["Measuring how well a model performs on unseen data","Training the model","Preprocessing dataset","Optimizing features"],
+    "answer": "Measuring how well a model performs on unseen data",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 14,
+    "question": "What is reinforcement learning?",
+    "options": ["Learning from labeled datasets","Learning without data","Learning where an agent makes decisions using rewards or penalties","Learning only through clustering"],
+    "answer": "Learning where an agent makes decisions using rewards or penalties",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 15,
+    "question": "What is overfitting in ML?",
+    "options": ["When a model performs well on training data but poorly on unseen data","When a model performs well on test data but poorly on training data","When the dataset is too small","When the model is too simple"],
+    "answer": "When a model performs well on training data but poorly on unseen data",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 16,
+    "question": "What is underfitting in ML?",
+    "options": ["When a model is too complex","When a model is too simple to capture patterns","When the dataset is too large","When the dataset is noisy"],
+    "answer": "When a model is too simple to capture patterns",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 17,
+    "question": "What is cross-validation?",
+    "options": ["A preprocessing method","A technique to evaluate ML models by partitioning data into folds","A feature scaling method","An optimization algorithm"],
+    "answer": "A technique to evaluate ML models by partitioning data into folds",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 18,
+    "question": "What is feature scaling?",
+    "options": ["Reducing number of features","Normalizing or standardizing features","Removing missing values","Encoding categorical features"],
+    "answer": "Normalizing or standardizing features",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 19,
+    "question": "What is normalization?",
+    "options": ["Rescales data to have mean 0 and variance 1","Rescales data to a fixed range, usually [0,1]","Drops irrelevant features","Handles missing values"],
+    "answer": "Rescales data to a fixed range, usually [0,1]",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 20,
+    "question": "What is standardization?",
+    "options": ["Rescales data to a fixed range","Rescales data to have mean 0 and standard deviation 1","Normalizes categorical variables","Encodes target labels"],
+    "answer": "Rescales data to have mean 0 and standard deviation 1",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 21,
+    "question": "What is a confusion matrix?",
+    "options": ["A table used to evaluate classification models","A matrix of features","A preprocessing step","An optimization method"],
+    "answer": "A table used to evaluate classification models",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 22,
+    "question": "What are precision and recall?",
+    "options": ["Precision measures predicted positives correctly, recall measures actual positives correctly","Precision measures false positives, recall measures false negatives","Both measure accuracy","Both measure dataset size"],
+    "answer": "Precision measures predicted positives correctly, recall measures actual positives correctly",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 23,
+    "question": "What is F1-score?",
+    "options": ["The arithmetic mean of precision and recall","The harmonic mean of precision and recall","The ratio of accuracy and precision","The variance of recall"],
+    "answer": "The harmonic mean of precision and recall",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 24,
+    "question": "What is ROC-AUC?",
+    "options": ["Measures regression error","Measures classification performance at thresholds","Measures dataset size","Measures variance"],
+    "answer": "Measures classification performance at thresholds",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 25,
+    "question": "What is random forest?",
+    "options": ["A single decision tree","An ensemble of decision trees","A clustering method","A regression technique"],
+    "answer": "An ensemble of decision trees",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 26,
+    "question": "What is support vector machine (SVM)?",
+    "options": ["A clustering algorithm","A supervised algorithm that finds optimal hyperplane","A deep learning model","An unsupervised method"],
+    "answer": "A supervised algorithm that finds optimal hyperplane",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 27,
+    "question": "What is k-means clustering?",
+    "options": ["A supervised algorithm","An optimization algorithm","An unsupervised algorithm that partitions data into k clusters","A reinforcement learning algorithm"],
+    "answer": "An unsupervised algorithm that partitions data into k clusters",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 28,
+    "question": "What is dimensionality reduction?",
+    "options": ["Reducing dataset size","Reducing number of features while preserving information","Increasing number of features","Scaling features to 0-1 range"],
+    "answer": "Reducing number of features while preserving information",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 29,
+    "question": "What is PCA?",
+    "options": ["Principal Component Analysis, reduces features while preserving variance","Polynomial Classification Algorithm","Preprocessing Categorical Attributes","Performance Control Analysis"],
+    "answer": "Principal Component Analysis, reduces features while preserving variance",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 30,
+    "question": "What is a neural network?",
+    "options": ["A set of algorithms modeled after the human brain","A clustering algorithm","A decision tree ensemble","A type of dataset"],
+    "answer": "A set of algorithms modeled after the human brain",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 31,
+    "question": "What is deep learning?",
+    "options": ["A clustering algorithm","A subset of ML using multi-layer neural networks","A data preprocessing technique","A statistical model"],
+    "answer": "A subset of ML using multi-layer neural networks",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 32,
+    "question": "What is gradient descent?",
+    "options": ["A classification method","An optimization algorithm that minimizes loss","A clustering technique","A regularization method"],
+    "answer": "An optimization algorithm that minimizes loss",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 33,
+    "question": "What is learning rate?",
+    "options": ["The number of training samples","The speed at which weights are updated","The number of features","The dataset size"],
+    "answer": "The speed at which weights are updated",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 34,
+    "question": "What is a loss function?",
+    "options": ["A function to normalize data","A measure of how well predictions match true values","A feature extraction method","An activation function"],
+    "answer": "A measure of how well predictions match true values",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 35,
+    "question": "What is bias-variance tradeoff?",
+    "options": ["Balancing underfitting and overfitting","Choosing correct dataset size","Scaling features properly","Reducing epochs"],
+    "answer": "Balancing underfitting and overfitting",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 36,
+    "question": "What is regularization?",
+    "options": ["An optimization algorithm","A technique to prevent overfitting by penalizing large weights","A data augmentation method","A scaling technique"],
+    "answer": "A technique to prevent overfitting by penalizing large weights",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 37,
+    "question": "What is dropout in neural networks?",
+    "options": ["Removing irrelevant features","Randomly ignoring neurons during training","Early stopping","Batch normalization"],
+    "answer": "Randomly ignoring neurons during training",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 38,
+    "question": "What is batch size?",
+    "options": ["The number of epochs","The number of training samples per iteration","The total dataset size","The number of features"],
+    "answer": "The number of training samples per iteration",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 39,
+    "question": "What is an activation function?",
+    "options": ["A function introducing non-linearity in neural networks","A loss function","A regularization method","A clustering algorithm"],
+    "answer": "A function introducing non-linearity in neural networks",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 40,
+    "question": "What is overfitting in neural networks?",
+    "options": ["When the network performs well on training but poorly on unseen data","When the network performs well on unseen data","When the dataset is too small","When the dataset is noisy"],
+    "answer": "When the network performs well on training but poorly on unseen data",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 41,
+    "question": "What is underfitting in neural networks?",
+    "options": ["When the network is too complex","When the network is too simple to capture patterns","When dataset is too large","When dataset has missing values"],
+    "answer": "When the network is too simple to capture patterns",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 42,
+    "question": "What is a convolutional neural network (CNN)?",
+    "options": ["A deep learning model for image data","A clustering algorithm","A text preprocessing tool","A feature scaling technique"],
+    "answer": "A deep learning model for image data",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 43,
+    "question": "What is a recurrent neural network (RNN)?",
+    "options": ["A neural network for sequential data","A decision tree","A clustering model","A normalization technique"],
+    "answer": "A neural network for sequential data",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 44,
+    "question": "What is a hyperparameter?",
+    "options": ["A configuration set before training like learning rate","A model weight","A feature of dataset","A loss function"],
+    "answer": "A configuration set before training like learning rate",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 45,
+    "question": "What is ensemble learning?",
+    "options": ["Using one single model","Combining multiple models to improve accuracy","Using unsupervised learning","Applying clustering to regression"],
+    "answer": "Combining multiple models to improve accuracy",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 46,
+    "question": "What is a confusion matrix used for?",
+    "options": ["Evaluating classification performance","Scaling features","Reducing dimensions","Clustering data"],
+    "answer": "Evaluating classification performance",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 47,
+    "question": "What is bagging?",
+    "options": ["A regularization technique","An ensemble method training on subsets","A clustering algorithm","A normalization technique"],
+    "answer": "An ensemble method training on subsets",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 48,
+    "question": "What is boosting?",
+    "options": ["A sequential ensemble technique focusing on errors","A scaling method","A clustering algorithm","A preprocessing method"],
+    "answer": "A sequential ensemble technique focusing on errors",
+    "difficulty": "Hard"
+  },
+ {
+  "id": 49,
+  "question": "What is the curse of dimensionality in Machine Learning?",
+  "options": [
+    "It refers to models performing better as dimensions increase",
+    "It refers to difficulties and sparsity issues that arise when data has too many features",
+    "It refers to the model overfitting on small datasets",
+    "It refers to neural networks not converging during training"
+  ],
+  "answer": "It refers to difficulties and sparsity issues that arise when data has too many features",
+  "difficulty": "Hard"
+},
+{
+  "id": 50,
+  "question": "What is the vanishing gradient problem in deep learning?",
+  "options": [
+    "When gradients become too large during training, causing unstable learning",
+    "When gradients approach zero, preventing weights from updating effectively in deep networks",
+    "When loss function values become infinite",
+    "When features vanish due to dimensionality reduction"
+  ],
+  "answer": "When gradients approach zero, preventing weights from updating effectively in deep networks",
+  "difficulty": "Hard"
+}
+
+ ],
+
+ "java":[
+  {
+    "id": 1,
+    "question": "What is Java?",
+    "options": ["A database system","A high-level, object-oriented programming language developed by Sun Microsystems","A scripting language","A type of hardware"],
+    "answer": "A high-level, object-oriented programming language developed by Sun Microsystems",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 2,
+    "question": "What are the main features of Java?",
+    "options": ["Platform independence, object-oriented, robust, secure, multithreaded, dynamic","Only object-oriented","Only dynamic and multithreaded","None of the above"],
+    "answer": "Platform independence, object-oriented, robust, secure, multithreaded, dynamic",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 3,
+    "question": "What is JVM?",
+    "options": ["Java Version Manager","Java Virtual Machine that executes bytecode and provides platform independence","Java Visual Module","Java Variable Method"],
+    "answer": "Java Virtual Machine that executes bytecode and provides platform independence",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 4,
+    "question": "What is JRE?",
+    "options": ["Java Runtime Environment providing libraries and JVM to run Java programs","Java Recursive Executor","Java Resource Extension","None of the above"],
+    "answer": "Java Runtime Environment providing libraries and JVM to run Java programs",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 5,
+    "question": "What is JDK?",
+    "options": ["Java Development Kit containing JRE and development tools to compile and run Java programs","Java Data Key","Java Debug Kit","None of the above"],
+    "answer": "Java Development Kit containing JRE and development tools to compile and run Java programs",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 6,
+    "question": "Difference between JDK, JRE, and JVM?",
+    "options": ["JDK is for running, JRE is for development, JVM runs bytecode","JDK is for development, JRE is for running, JVM runs bytecode","All are the same","JVM is only for compiling"],
+    "answer": "JDK is for development, JRE is for running, JVM runs bytecode",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 7,
+    "question": "Difference between Java and C++?",
+    "options": ["Java is platform-independent and does not support pointers; C++ is platform-dependent and supports pointers","Java supports pointers; C++ does not","Both are platform-independent","Both support pointers"],
+    "answer": "Java is platform-independent and does not support pointers; C++ is platform-dependent and supports pointers",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 8,
+    "question": "What is a class in Java?",
+    "options": ["A blueprint for objects containing fields and methods","An instance of an object","A method","A variable type"],
+    "answer": "A blueprint for objects containing fields and methods",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 9,
+    "question": "What is an object in Java?",
+    "options": ["A blueprint for a class","An instance of a class with state and behavior","A method of a class","A data type"],
+    "answer": "An instance of a class with state and behavior",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 10,
+    "question": "What is a constructor in Java?",
+    "options": ["A method to delete objects","A constructor initializes objects and has the same name as the class","A variable","A static method"],
+    "answer": "A constructor initializes objects and has the same name as the class",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 11,
+    "question": "Access modifiers in Java?",
+    "options": ["public, private, protected, default","public only","private only","protected only"],
+    "answer": "public, private, protected, default",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 12,
+    "question": "What is the 'this' keyword?",
+    "options": ["Refers to the current object","Refers to superclass","Refers to a static variable","Refers to final class"],
+    "answer": "Refers to the current object",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 13,
+    "question": "What is static keyword?",
+    "options": ["Static members belong to class rather than instance","Static members belong to object","Used for inheritance","Used for polymorphism"],
+    "answer": "Static members belong to class rather than instance",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 14,
+    "question": "What is a package?",
+    "options": ["Groups related classes and interfaces together","A single class","A variable type","A method type"],
+    "answer": "Groups related classes and interfaces together",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 15,
+    "question": "What is an exception?",
+    "options": ["An abnormal condition during program execution","A variable","A method type","A class"],
+    "answer": "An abnormal condition during program execution",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 16,
+    "question": "What is try-catch block?",
+    "options": ["Used to handle exceptions","Used to create objects","Used for loops","Used for inheritance"],
+    "answer": "Used to handle exceptions",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 17,
+    "question": "What is finally block?",
+    "options": ["Block executed after try-catch, whether exception occurs or not","Block executed only on exception","Block executed only on normal execution","None of the above"],
+    "answer": "Block executed after try-catch, whether exception occurs or not",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 18,
+    "question": "What is throw keyword?",
+    "options": ["Used to explicitly throw an exception","Used to catch exception","Used to declare a variable","Used to create a thread"],
+    "answer": "Used to explicitly throw an exception",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 19,
+    "question": "What is throws keyword?",
+    "options": ["Used in method signature to declare possible exceptions","Used to create a class","Used to override method","Used to create thread"],
+    "answer": "Used in method signature to declare possible exceptions",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 20,
+    "question": "What is a thread in Java?",
+    "options": ["A lightweight subprocess with its own call stack","A process that runs OS commands","A method call","A variable type"],
+    "answer": "A lightweight subprocess with its own call stack",
+    "difficulty": "Easy"
+  },
+
+
+  {
+    "id": 21,
+    "question": "Types of inheritance in Java?",
+    "options": ["Single, multilevel, hierarchical. Multiple inheritance via interfaces","Single only","Multiple inheritance via classes","None of the above"],
+    "answer": "Single, multilevel, hierarchical. Multiple inheritance via interfaces",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 22,
+    "question": "What is polymorphism in Java?",
+    "options": ["Ability to use one interface for multiple forms via method overloading and overriding","Data hiding","Encapsulation","Inheritance only"],
+    "answer": "Ability to use one interface for multiple forms via method overloading and overriding",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 23,
+    "question": "What is encapsulation?",
+    "options": ["Wrapping data and methods in a single unit and restricting access via access modifiers","Overloading methods","Inheritance","Polymorphism"],
+    "answer": "Wrapping data and methods in a single unit and restricting access via access modifiers",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 24,
+    "question": "What is abstraction?",
+    "options": ["Hiding implementation details and showing only functionality","Exposing implementation details","Encapsulation","Polymorphism"],
+    "answer": "Hiding implementation details and showing only functionality",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 25,
+    "question": "What is an abstract class?",
+    "options": ["Class declared with abstract keyword, cannot be instantiated, can have abstract methods","A normal class","A final class","A static class"],
+    "answer": "Class declared with abstract keyword, cannot be instantiated, can have abstract methods",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 26,
+    "question": "What is an interface in Java?",
+    "options": ["Contains abstract methods and constants, implemented by classes","A class","A data type","A variable"],
+    "answer": "Contains abstract methods and constants, implemented by classes",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 27,
+    "question": "Difference between abstract class and interface?",
+    "options": ["Abstract class can have non-abstract methods, interface only abstract methods (before Java 8)","Both are same","Interface can have non-abstract methods, abstract class cannot","None of the above"],
+    "answer": "Abstract class can have non-abstract methods, interface only abstract methods (before Java 8)",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 28,
+    "question": "What is method overloading?",
+    "options": ["Defining multiple methods with the same name but different parameters","Defining a method in a subclass with the same signature","A constructor type","A variable type"],
+    "answer": "Defining multiple methods with the same name but different parameters",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 29,
+    "question": "What is method overriding?",
+    "options": ["Defining a method in a subclass with the same signature as in the superclass","Defining multiple methods with same name but different parameters","A constructor type","A variable type"],
+    "answer": "Defining a method in a subclass with the same signature as in the superclass",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 30,
+    "question": "What is the 'super' keyword?",
+    "options": ["Refers to superclass methods, constructors, and variables","Refers to the current object","Refers to a static variable","Refers to a final class"],
+    "answer": "Refers to superclass methods, constructors, and variables",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 31,
+    "question": "Final variables, methods, and classes are?",
+    "options": ["Variables cannot change, methods cannot be overridden, classes cannot be subclassed","Variables can change, methods can be overridden, classes can be subclassed","Only applies to methods","Only applies to classes"],
+    "answer": "Variables cannot change, methods cannot be overridden, classes cannot be subclassed",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 32,
+    "question": "Difference between '==' and 'equals()'?",
+    "options": ["'==' compares references, equals() compares content","'==' compares content, equals() compares references","Both compare references","Both compare content"],
+    "answer": "'==' compares references, equals() compares content",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 33,
+    "question": "Difference between checked and unchecked exceptions?",
+    "options": ["Checked exceptions are checked at compile-time, unchecked at runtime","Both checked at runtime","Both checked at compile-time","None of the above"],
+    "answer": "Checked exceptions are checked at compile-time, unchecked at runtime",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 34,
+    "question": "What is multi-threading?",
+    "options": ["Execution of multiple threads simultaneously","Execution of single thread","Execution of methods sequentially","A type of exception"],
+    "answer": "Execution of multiple threads simultaneously",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 35,
+    "question": "How to create a thread in Java?",
+    "options": ["By extending Thread class or implementing Runnable interface","By using static methods","By using final class","By using packages"],
+    "answer": "By extending Thread class or implementing Runnable interface",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 36,
+    "question": "What is synchronization?",
+    "options": ["Ensures that only one thread accesses a resource at a time","Ensures multiple threads access same resource simultaneously","A method type","A variable type"],
+    "answer": "Ensures that only one thread accesses a resource at a time",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 37,
+    "question": "Difference between ArrayList and LinkedList?",
+    "options": ["ArrayList uses dynamic array; LinkedList uses doubly linked list, fast insertion/deletion","ArrayList uses linked list; LinkedList uses array","Both are same","None of the above"],
+    "answer": "ArrayList uses dynamic array; LinkedList uses doubly linked list, fast insertion/deletion",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 38,
+    "question": "Difference between HashMap and HashTable?",
+    "options": ["HashMap is unsynchronized, allows null keys; Hashtable is synchronized, no null keys","HashMap is synchronized; Hashtable is unsynchronized","Both allow null keys","Both are unsynchronized"],
+    "answer": "HashMap is unsynchronized, allows null keys; Hashtable is synchronized, no null keys",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 39,
+    "question": "Difference between List and Set?",
+    "options": ["List allows duplicates and preserves order; Set has unique elements, no order guaranteed","Both allow duplicates","Set allows duplicates; List does not","Both are unordered"],
+    "answer": "List allows duplicates and preserves order; Set has unique elements, no order guaranteed",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 40,
+    "question": "What is String pool?",
+    "options": ["A special memory area where string literals are stored to save memory","A variable storage","A database","A class type"],
+    "answer": "A special memory area where string literals are stored to save memory",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 41,
+    "question": "Difference between String, StringBuffer, and StringBuilder?",
+    "options": ["String immutable; StringBuffer synchronized; StringBuilder unsynchronized","All are immutable","All are synchronized","StringBuilder immutable; StringBuffer unsynchronized"],
+    "answer": "String immutable; StringBuffer synchronized; StringBuilder unsynchronized",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 42,
+    "question": "What is autoboxing and unboxing?",
+    "options": ["Automatic conversion between primitive types and wrapper objects","Manual conversion only","Creating threads","Exception handling"],
+    "answer": "Automatic conversion between primitive types and wrapper objects",
+    "difficulty": "Medium"
+  },
+
+  {
+    "id": 43,
+    "question": "What is inter-thread communication?",
+    "options": ["Communication between threads using wait(), notify(), notifyAll()","Communication between processes","Communication between objects","None of the above"],
+    "answer": "Communication between threads using wait(), notify(), notifyAll()",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 44,
+    "question": "What is Java Collections Framework?",
+    "options": ["Provides data structures like List, Set, Map and algorithms to manipulate them","A database framework","A UI library","A web framework"],
+    "answer": "Provides data structures like List, Set, Map and algorithms to manipulate them",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 45,
+    "question": "What is Iterator?",
+    "options": ["An object to traverse elements in a collection","A variable type","A method","A thread type"],
+    "answer": "An object to traverse elements in a collection",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 46,
+    "question": "What is enhanced for loop?",
+    "options": ["A for-each loop to iterate over arrays or collections","A while loop","A do-while loop","A recursive method"],
+    "answer": "A for-each loop to iterate over arrays or collections",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 47,
+    "question": "What are wrapper classes?",
+    "options": ["Classes like Integer, Double, etc., that wrap primitive data types","Classes for objects only","A type of collection","A UI framework"],
+    "answer": "Classes like Integer, Double, etc., that wrap primitive data types",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 48,
+    "question": "What is garbage collection?",
+    "options": ["Automatic memory management process that deletes unreferenced objects","Manual memory management","A variable cleanup process","A thread process"],
+    "answer": "Automatic memory management process that deletes unreferenced objects",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 49,
+    "question": "Difference between constructor and method?",
+    "options": ["Constructor has no return type and is called automatically; method has return type and is called explicitly","Both are the same","Method has no return type; constructor does","Constructor is static"],
+    "answer": "Constructor has no return type and is called automatically; method has return type and is called explicitly",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 50,
+    "question": "What is synchronization?",
+    "options": ["Ensures that only one thread accesses a resource at a time","Ensures multiple threads access same resource simultaneously","A method type","A variable type"],
+    "answer": "Ensures that only one thread accesses a resource at a time",
+    "difficulty": "Hard"
+  }
+],
+
+    "sql":[
+  {
+    "id": 1,
+    "question": "What is SQL?",
+    "options": ["SQL (Structured Query Language) is a standard language for managing and manipulating relational databases.","SQL is a programming language used for web development.","SQL is used to design mobile applications.","SQL is a markup language for styling web pages."],
+    "answer": "SQL (Structured Query Language) is a standard language for managing and manipulating relational databases.",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 2,
+    "question": "What are the different types of SQL commands?",
+    "options": ["DDL, DML, DCL, TCL","HTML, CSS, JS","Python, Java, C++","GET, POST, PUT, DELETE"],
+    "answer": "DDL, DML, DCL, TCL",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 3,
+    "question": "What is a primary key?",
+    "options": ["A column that can contain duplicate values","A column that uniquely identifies each record and cannot be NULL","A temporary key used for joins","A key that references another table's column"],
+    "answer": "A column that uniquely identifies each record and cannot be NULL",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 4,
+    "question": "What is a foreign key?",
+    "options": ["A key that uniquely identifies each record in a table","A field in one table that refers to the primary key in another table","A key used for encryption","A column that stores unique numbers"],
+    "answer": "A field in one table that refers to the primary key in another table",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 5,
+    "question": "What is a unique key?",
+    "options": ["A key that ensures all values in a column are unique but allows one NULL value","A key that allows duplicate values","A key that joins two tables","A key used for sorting data"],
+    "answer": "A key that ensures all values in a column are unique but allows one NULL value",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 6,
+    "question": "What is a SQL JOIN?",
+    "options": ["A way to combine rows from two or more tables based on a related column","A function to calculate sums","A command to delete rows","A type of key constraint"],
+    "answer": "A way to combine rows from two or more tables based on a related column",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 7,
+    "question": "What are the types of SQL JOINs?",
+    "options": ["INNER JOIN, LEFT JOIN, RIGHT JOIN, FULL OUTER JOIN","PRIMARY JOIN, FOREIGN JOIN","HASH JOIN, MERGE JOIN","LEFT JOIN, CROSS JOIN, SELF JOIN, NATURAL JOIN"],
+    "answer": "INNER JOIN, LEFT JOIN, RIGHT JOIN, FULL OUTER JOIN",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 8,
+    "question": "What is GROUP BY in SQL?",
+    "options": ["Aggregates rows that have same values into summary rows","Filters data","Deletes duplicate rows","Indexes a table"],
+    "answer": "Aggregates rows that have same values into summary rows",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 9,
+    "question": "What are aggregate functions in SQL?",
+    "options": ["COUNT, SUM, AVG, MAX, MIN","INNER, LEFT, RIGHT, OUTER","DDL, DML, DCL, TCL","ISNULL, COALESCE, UPPER, LOWER"],
+    "answer": "COUNT, SUM, AVG, MAX, MIN",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 10,
+    "question": "What are scalar functions in SQL?",
+    "options": ["Operate on single value and return single value (UPPER(), LOWER(), LEN())","Aggregate multiple rows","Delete rows","Create temporary tables"],
+    "answer": "Operate on single value and return single value (UPPER(), LOWER(), LEN())",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 11,
+    "question": "What is the difference between CHAR and VARCHAR?",
+    "options": ["CHAR is fixed-length; VARCHAR is variable-length","Both are fixed-length","Both are variable-length","CHAR stores numbers only"],
+    "answer": "CHAR is fixed-length; VARCHAR is variable-length",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 12,
+    "question": "What is the difference between INT and BIGINT?",
+    "options": ["INT stores smaller integers; BIGINT stores larger integers","Both store same size integers","INT stores strings","BIGINT stores decimals"],
+    "answer": "INT stores smaller integers; BIGINT stores larger integers",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 13,
+    "question": "What is NULL in SQL?",
+    "options": ["Represents missing or undefined values","Zero value","Empty string","Default key value"],
+    "answer": "Represents missing or undefined values",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 14,
+    "question": "What is a database schema?",
+    "options": ["A collection of database objects like tables, views, procedures","A temporary table","A single table","A query"],
+    "answer": "A collection of database objects like tables, views, procedures",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 15,
+    "question": "What is a SQL view?",
+    "options": ["A view is a virtual table created by a query that pulls data from one or more tables","A physical table stored permanently in the database","A function that calculates sums","A type of JOIN"],
+    "answer": "A view is a virtual table created by a query that pulls data from one or more tables",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 16,
+    "question": "What is a stored procedure?",
+    "options": ["A precompiled set of SQL statements stored in the database for reuse","A virtual table","A temporary table","A query for JOIN"],
+    "answer": "A precompiled set of SQL statements stored in the database for reuse",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 17,
+    "question": "What is a trigger in SQL?",
+    "options": ["Instructions executed automatically in response to events on a table","A type of JOIN","A stored function","An index type"],
+    "answer": "Instructions executed automatically in response to events on a table",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 18,
+    "question": "What is a cursor in SQL?",
+    "options": ["Allows row-by-row processing of query results","A JOIN","An index","A view"],
+    "answer": "Allows row-by-row processing of query results",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 19,
+    "question": "What is a recursive query?",
+    "options": ["A query that calls itself to retrieve hierarchical data","A JOIN","An aggregate function","A stored procedure"],
+    "answer": "A query that calls itself to retrieve hierarchical data",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 20,
+    "question": "What is a sequence in SQL?",
+    "options": ["Generates unique numeric values, often used for primary keys","Deletes rows","Aggregates data","A temporary table"],
+    "answer": "Generates unique numeric values, often used for primary keys",
+    "difficulty": "Easy"
+  },
+
+ 
+  {
+    "id": 21,
+    "question": "What is a candidate key?",
+    "options": ["A column or set of columns that can qualify as a primary key","A temporary key used in joins","A key that encrypts data","A key that is used to sort rows"],
+    "answer": "A column or set of columns that can qualify as a primary key",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 22,
+    "question": "What is a composite key?",
+    "options": ["A key composed of a single column","A primary key composed of two or more columns","A temporary key used for calculations","A key used to index data"],
+    "answer": "A primary key composed of two or more columns",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 23,
+    "question": "What is the difference between INNER JOIN and LEFT JOIN?",
+    "options": ["INNER JOIN returns matching rows; LEFT JOIN returns all rows from left table and matched rows from right table","INNER JOIN returns all rows; LEFT JOIN returns only matching rows","INNER JOIN is faster than LEFT JOIN","LEFT JOIN deletes unmatched rows"],
+    "answer": "INNER JOIN returns matching rows; LEFT JOIN returns all rows from left table and matched rows from right table",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 24,
+    "question": "What is normalization?",
+    "options": ["Normalization organizes data to reduce redundancy and improve integrity","Normalization combines tables to improve query performance","Normalization sorts rows alphabetically","Normalization deletes unnecessary tables"],
+    "answer": "Normalization organizes data to reduce redundancy and improve integrity",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 25,
+    "question": "What are the normal forms in SQL?",
+    "options": ["1NF, 2NF, 3NF, BCNF, 4NF, 5NF","DDL, DML, DCL, TCL","INNER, LEFT, RIGHT, OUTER","SUM, COUNT, AVG, MAX, MIN"],
+    "answer": "1NF, 2NF, 3NF, BCNF, 4NF, 5NF",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 26,
+    "question": "What is denormalization?",
+    "options": ["Combining tables to reduce joins and improve query performance","Organizing data to reduce redundancy","Deleting unnecessary tables","Creating temporary tables"],
+    "answer": "Combining tables to reduce joins and improve query performance",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 27,
+    "question": "What is an index in SQL?",
+    "options": ["A database object that improves data retrieval speed","A primary key","A temporary table","A stored procedure"],
+    "answer": "A database object that improves data retrieval speed",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 28,
+    "question": "What is the difference between clustered and non-clustered index?",
+    "options": ["A clustered index determines the physical order of data; a non-clustered index points separately to table data","Both are the same","Non-clustered index stores data physically","Clustered index is used for temporary tables"],
+    "answer": "A clustered index determines the physical order of data; a non-clustered index points separately to table data",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 29,
+    "question": "What is a SQL transaction?",
+    "options": ["A sequence of SQL statements executed as a single unit","A function to delete tables","A temporary table","A stored procedure"],
+    "answer": "A sequence of SQL statements executed as a single unit",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 30,
+    "question": "What are ACID properties?",
+    "options": ["Atomicity, Consistency, Isolation, Durability","Addition, Comparison, Integration, Deletion","Access, Control, Integrity, Data","Aggregate, Count, Index, Delete"],
+    "answer": "Atomicity, Consistency, Isolation, Durability",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 31,
+    "question": "What is the difference between TRUNCATE, DELETE, and DROP?",
+    "options": ["DELETE removes rows individually, TRUNCATE removes all rows but keeps structure, DROP deletes table","All three are the same","DELETE deletes table, TRUNCATE removes structure, DROP deletes rows","TRUNCATE deletes single rows, DELETE removes table, DROP truncates table"],
+    "answer": "DELETE removes rows individually, TRUNCATE removes all rows but keeps structure, DROP deletes table",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 32,
+    "question": "What is a subquery?",
+    "options": ["A query nested inside another query","A JOIN operation","A temporary table","A stored procedure"],
+    "answer": "A query nested inside another query",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 33,
+    "question": "What is the difference between UNION and UNION ALL?",
+    "options": ["UNION removes duplicates; UNION ALL includes duplicates","UNION is faster","Both are the same","UNION ALL removes duplicates; UNION includes duplicates"],
+    "answer": "UNION removes duplicates; UNION ALL includes duplicates",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 34,
+    "question": "What is HAVING in SQL?",
+    "options": ["Filters groups based on aggregate functions","Filters rows before grouping","Deletes groups","Indexes grouped rows"],
+    "answer": "Filters groups based on aggregate functions",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 35,
+    "question": "How do you handle NULL values in SQL?",
+    "options": ["Use IS NULL, IS NOT NULL, or COALESCE","Use DELETE","Use JOIN","Use GROUP BY"],
+    "answer": "Use IS NULL, IS NOT NULL, or COALESCE",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 36,
+    "question": "What is the difference between INNER JOIN and OUTER JOIN?",
+    "options": ["INNER JOIN returns matching rows; OUTER JOIN returns matching and non-matching rows","Both return same rows","INNER JOIN returns all rows; OUTER JOIN returns matching rows","INNER JOIN deletes unmatched rows"],
+    "answer": "INNER JOIN returns matching rows; OUTER JOIN returns matching and non-matching rows",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 37,
+    "question": "What is CROSS JOIN?",
+    "options": ["Returns the Cartesian product of two tables","Returns only matching rows","Deletes unmatched rows","Filters data"],
+    "answer": "Returns the Cartesian product of two tables",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 38,
+    "question": "What is a self JOIN?",
+    "options": ["Joins a table with itself using an alias","Joins two different tables","Joins temporary tables","Joins only primary keys"],
+    "answer": "Joins a table with itself using an alias",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 39,
+    "question": "What is a correlated subquery?",
+    "options": ["Depends on the outer query and executes for each row","A JOIN","A temporary table","A function"],
+    "answer": "Depends on the outer query and executes for each row",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 40,
+    "question": "What is indexing and why is it used?",
+    "options": ["Speeds up data retrieval by creating a data structure","Deletes duplicate rows","Aggregates data","Filters groups"],
+    "answer": "Speeds up data retrieval by creating a data structure",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 41,
+    "question": "What are temporary tables in SQL?",
+    "options": ["Store data temporarily for session-specific queries and are deleted automatically","Store permanent data","Are the same as views","Used only for JOIN operations"],
+    "answer": "Store data temporarily for session-specific queries and are deleted automatically",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 42,
+    "question": "What is a surrogate key?",
+    "options": ["An artificial unique identifier for a table, usually auto-incremented","Primary key","Foreign key","Temporary key"],
+    "answer": "An artificial unique identifier for a table, usually auto-incremented",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 43,
+    "question": "What is a composite key in SQL?",
+    "options": ["Two or more columns combined to uniquely identify a row","Single column primary key","Temporary key","Foreign key"],
+    "answer": "Two or more columns combined to uniquely identify a row",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 44,
+    "question": "What is data integrity?",
+    "options": ["Ensures accuracy, consistency, and reliability of data","Deletes duplicates","Aggregates rows","Indexes tables"],
+    "answer": "Ensures accuracy, consistency, and reliability of data",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 45,
+    "question": "What is referential integrity?",
+    "options": ["Ensures foreign key values match primary key values in related tables","Deletes unmatched rows","Aggregates data","Indexes tables"],
+    "answer": "Ensures foreign key values match primary key values in related tables",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 46,
+    "question": "What is a stored function?",
+    "options": ["A database object that returns a single value and can be used in SQL statements","A view","A temporary table","An index"],
+    "answer": "A database object that returns a single value and can be used in SQL statements",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 47,
+    "question": "What is a pivot table in SQL?",
+    "options": ["Rotates rows into columns to summarize data","Deletes duplicate rows","Aggregates values only","Indexes tables"],
+    "answer": "Rotates rows into columns to summarize data",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 48,
+    "question": "What is a materialized view?",
+    "options": ["Stores the result of a query physically and can be refreshed periodically","A temporary table","A JOIN","An index"],
+    "answer": "Stores the result of a query physically and can be refreshed periodically",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 49,
+    "question": "What is partitioning in SQL?",
+    "options": ["Splits a large table into smaller, more manageable pieces for performance","Deletes rows","Aggregates data","Indexes columns"],
+    "answer": "Splits a large table into smaller, more manageable pieces for performance",
+    "difficulty": "Hard"
+  },
+  {
+    "id": 50,
+    "question": "What is a sequence in SQL used for?",
+    "options": ["To automatically generate unique numeric values for columns, often used as primary keys","To join two tables","To temporarily store data","To aggregate values in a table"],
+    "answer": "To automatically generate unique numeric values for columns, often used as primary keys",
+    "difficulty": "Hard"
+  }
+]
+
+    
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

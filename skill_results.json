@@ -1,0 +1,39 @@
+{
+  "results": {
+    "Python": 1,
+    "SQL": 2
+  },
+  "details": {
+    "Python": [
+      {
+        "question": "What data type is returned by range()",
+        "your_answer": "range",
+        "correct_answer": "range",
+        "result": "Correct"
+      },
+      {
+        "question": "Which is used to define a function?",
+        "your_answer": "func",
+        "correct_answer": "def",
+        "result": "Incorrect"
+      }
+    ],
+    "SQL": [
+      {
+        "question": "Which clause filters rows?",
+        "your_answer": "WHERE",
+        "correct_answer": "WHERE",
+        "result": "Correct"
+      },
+      {
+        "question": "Which command selects data?",
+        "your_answer": "SELECT",
+        "correct_answer": "SELECT",
+        "result": "Correct"
+      }
+    ]
+  },
+  "meta": {
+    "questions_per_skill": 5
+  }
+}

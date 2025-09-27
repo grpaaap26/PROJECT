@@ -1,0 +1,10 @@
+{
+  "name": "Can you please tell me your full name?",
+  "email": "What is your email address?",
+  "phone": "Can you share your phone number?",
+  "education": "Tell me about your highest education qualification.",
+  "skills": "What are your key technical skills? (Also you can take the MCQ skill test in the separate Streamlit app.)",
+  "experience": "Do you have any previous work experience? If yes, briefly describe.",
+  "projects": "Can you describe one project you have worked on and your role in it?",
+  "achievements": "Would you like to share any achievements or certifications?"
+}
